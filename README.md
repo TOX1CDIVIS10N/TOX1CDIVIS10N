@@ -25,3 +25,20 @@ THE SCIENTIST OF THE DAY ; BLACKROCK.
 <img width="736" height="434" alt="subspace" src="https://github.com/user-attachments/assets/0a81c202-773e-4e8a-b102-400510c76e04" />
 
 ────── **" do not worrying about my experiments. your concern is beginning to interfere with my WORK. "** ──────
+
+<p align="left">
+<img width="736" height="736" alt="subspace widget" src="https://github.com/user-attachments/assets/354d1f64-e403-463d-a686-15c03ed50984" />
+
+<p align="right">
+<img width="735" height="534" alt="Không Có Tiêu Đề44_20261203174910" src="https://github.com/user-attachments/assets/5f7b3f3c-2ebc-45e2-8e0b-294d1992a445" />
+  
+<p align="center">
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&duration=4100&pause=1000&color=FF0066&width=500&lines=MY+INVENTION+WORKED+!+" alt="Typing SVG" />
+
+<p align="center">
+<img width="600" height="30" alt="c2f606e4" src="https://github.com/user-attachments/assets/5df5a31e-227a-4f5f-bf1e-d7ff7e25e2bd" />
+
+<p align="center">
+<img width="360" height="360" alt="snake-heart" src="https://github.com/user-attachments/assets/68549e93-7546-4dd1-8d33-224bc2198929" />
+<p align="center">
+im #lazy
