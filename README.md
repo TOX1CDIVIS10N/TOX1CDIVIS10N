@@ -1,1 +1,3 @@
-<img width="736" height="414" alt="subspace" src="https://github.com/user-attachments/assets/5b269122-1179-488d-ad55-fb52ad333595" />
+<p align="center">
+<img width="735" height="525" alt="subspace (1)" src="https://github.com/user-attachments/assets/6cc71b65-213a-418e-a9cf-506fcf096314" />
+
