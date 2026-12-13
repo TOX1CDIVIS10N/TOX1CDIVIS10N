@@ -47,7 +47,21 @@
 <p align="center">
 <img width="735" height="482" alt="105f1134-5d9d-468a-ba4c-112dd9171615" src="https://github.com/user-attachments/assets/c22c6219-a747-46b2-9e8e-edbcf050e064" />
 
+### forgot my flags lmao ;; js in case :)
 
-# GOODNIGHT! 1! 1! 1! 
 <p align="center">
-<img width="507" height="519" alt="Ok" src="https://github.com/user-attachments/assets/dbf3c285-0588-40cb-9dcb-c2b100a2ec9b" />
+<img width="l50" height="100" alt="non-binary-enby" src="https://github.com/user-attachments/assets/5f47a1a5-97ae-4609-adb0-fc70c42dc91c" />
+<img width="150" height="100" alt="transmasc-transmasculine" src="https://github.com/user-attachments/assets/e2e3ba30-c9cf-4a9c-8874-129bba78404b" />
+<img width="150" height="100" alt="lesboy-cutecore4chan" src="https://github.com/user-attachments/assets/e63b2286-1ea8-4224-9d8e-956cfdd46a13" />
+<img width="150" height="100" alt="long-live-the-lesbians-lesbian" src="https://github.com/user-attachments/assets/22b75ef1-77f7-4c20-b67a-7be54988042e" />
+<img width="150" height="100" alt="75b99a0f" src="https://github.com/user-attachments/assets/32f6ef4f-c634-4dfe-bce0-cf80a474979a" />
+
+<p align="center">
+<img width="220" height="167" alt="subspace-subspace-phighting" src="https://github.com/user-attachments/assets/58d6327f-543a-408e-90f6-c35ff251fe63" />
+
+    i love #autumnSeason
+
+<p align="center">
+<img width="498" height="498" alt="yumeship-poisonivyume" src="https://github.com/user-attachments/assets/ff58818d-a85e-4b74-9bad-16c3f10915ce" />
+
+# ^^^  THE GIF IS COOL ALRIGHT???  CREDIT THO!! ^^^
